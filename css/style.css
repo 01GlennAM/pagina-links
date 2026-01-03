@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Space Mono", monospace;
+    background-image: url('../img/venti-views-_JwjoWbXt7c-unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+
+    /* aca se crea para la imagen de fonde se vea trasparente en el fondo y no resalte tanto */
+    &::after{
+        content: '';
+        width: 100%;
+        height: 100%;
+        background: rgba(255, 255, 255, 0.4); /* el ultimo 0.5 es para q se vea brillosa  */ 
+        position: absolute;
+        top: 0;
+        left: 0;
+        backdrop-filter: blur(10px); /* el blur es la opacidad de la foto en el fonde  */ 
+        z-index: 0; /*para mandarla a la parte de atras */ 
+    } 
+}
+
+.contenedor{
+    position: relative;
+    z-index: 1;
+    /* background: #ccc; */
+    width: 90%;
+    max-width: 700px;
+    margin: auto;
+    padding: 50px;
+
+    .bio{
+        text-align: center;
+
+        .img{
+            width: 150px;
+            height: auto;
+            border-radius: 10%;
+            
+        }
+
+        .nombre{
+            margin: 5px;
+            color: #0b2545;
+
+        }
+
+        .descripción{
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #00b4d8;
+        }
+    }
+}
+
+.links{
+    .links{
+        color: black;
+        display: block;
+        text-align: center;
+        margin-top: 40px;
+        text-decoration: none;
+        border: 3px solid black;
+        border-radius: 10px;
+        text-transform: uppercase;
+        padding: 20px;
+        font-weight: 700;
+        transition: 0.2s ease all; /* la duracion en el cambio de color   de los botones*/ 
+        /* se crea las sombras q hacen el efecto de hundir el boton */ 
+        box-shadow: 
+        1px 1px 0px 0px black,        
+        2px 2px 0px 0px black,        
+        3px 3px 0px 0px black,        
+        4px 4px 0px 0px black,       
+        5px 5px 0px 0px black; 
+        
+        transform: translate(-5px, -5px);
+
+        &:hover{
+            color: #fff;
+            box-shadow: 0px 0px 0px 0px; /* esto tambien  hace parte del efecto del boton q se hunde */
+            transform: translate(0px, 0px);
+        }
+
+        &.sitio-web:hover{
+            background: rgb(188, 128, 16);
+            color: #FFF;
+
+        }
+        &.GitHub:hover{
+            background: #1A2730;
+            color: #FFF;
+
+        }
+
+        &.Linkening:hover{
+            background: #023e8a;
+            color: #fff;
+
+        }
+
+        &.Portafolio:hover{
+            background: #098698;
+            color: #FFF;
+
+        }
+
+
+
+
+    
+    }
+    
+
+}
